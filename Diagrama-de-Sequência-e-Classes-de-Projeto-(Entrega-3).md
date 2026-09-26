@@ -88,11 +88,10 @@ sequenceDiagram
     C-->>UI: sucesso(protocolo, previsao)
     UI-->>A: exibeConfirmacao()
     end
-
 2. Diagrama de Classes de Projeto
 Neste diagrama, incorporamos o feedback da entrega anterior (corrigindo agregações/composições e multiplicidades) e adicionamos os métodos identificados no diagrama de sequência, bem como as Classes de Projeto (Controladores, Repositórios e Interfaces Externas).
 
-
+Snippet de código
 classDiagram
     %% Classes de Fronteira / Externas (Design)
     class IServicoSMS {
@@ -204,8 +203,6 @@ classDiagram
     Refeicao <|-- PratoPrincipal
     Refeicao <|-- Acompanhamento
     Refeicao <|-- Sobremesa
-
-
 3. Justificativa do Mapeamento (Checklist de Critérios da N2)
 Estímulos do Ator: O diagrama de sequência reflete as interações diretas do Assinante (ex: informarCelular(), selecionarPlano(), informarPagamento()) mapeadas diretamente das telas do protótipo.
 
