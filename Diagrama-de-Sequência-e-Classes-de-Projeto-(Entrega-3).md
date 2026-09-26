@@ -88,6 +88,11 @@ sequenceDiagram
     C-->>UI: sucesso(protocolo, previsao)
     UI-->>A: exibeConfirmacao()
     end
+
+2. Diagrama de Classes de Projeto
+Neste diagrama, incorporamos o feedback da entrega anterior (corrigindo agregações/composições e multiplicidades) e adicionamos os métodos identificados no diagrama de sequência, bem como as Classes de Projeto (Controladores, Repositórios e Interfaces Externas).
+
+
 classDiagram
     %% Classes de Fronteira / Externas (Design)
     class IServicoSMS {
@@ -200,3 +205,14 @@ classDiagram
     Refeicao <|-- Acompanhamento
     Refeicao <|-- Sobremesa
 
+
+3. Justificativa do Mapeamento (Checklist de Critérios da N2)
+Estímulos do Ator: O diagrama de sequência reflete as interações diretas do Assinante (ex: informarCelular(), selecionarPlano(), informarPagamento()) mapeadas diretamente das telas do protótipo.
+
+Distribuição de Objetos e Respostas: A resposta do sistema foi delegada da View (UI) para o Controlador (AssinaturaController), que instancia objetos (CodigoConfirmacao, Pedido, Assinatura) e aciona serviços (IServicoSMS, IOperadoraCartaoCredito).
+
+Novas Classes de Projeto: Foram inseridas classes exclusivas da fase de projeto para suportar a arquitetura, como o AssinaturaController e as Interfaces Externas IOperadoraCartaoCredito e IServicoSMS. Também foi adicionada a classe Cardapio.
+
+Mapeamento de Métodos (Assinaturas): As trocas de mensagens no diagrama de sequência foram declaradas como métodos tipados (com parâmetros e retornos) nas respectivas classes do Diagrama de Classes de Projeto.
+
+Correção dos Relacionamentos: Atendendo ao feedback da N1, as composições inadequadas foram alteradas para associações simples dirigidas (-->), como em Assinante -> Endereco e ItemPedido -> Refeicao. A previsão da primeira entrega foi incluída como atributo na Assinatura.
