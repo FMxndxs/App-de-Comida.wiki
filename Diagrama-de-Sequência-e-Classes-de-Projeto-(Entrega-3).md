@@ -88,6 +88,28 @@ sequenceDiagram
     C-->>UI: sucesso(protocolo, previsao)
     UI-->>A: exibeConfirmacao()
     end
+
+    %% Etapa 4: Logística e Pagamento
+    rect rgb(255, 250, 240)
+    A->>UI: informarEndereco(cep, rua, num, tipo="Entrega")
+    UI->>C: registrarEndereco(Endereco)
+    C->>Ass: <<create>> instanciarAssinatura(Assinante, Plano, Pedido, Endereco)
+    Ass->>Ass: setStatus("Aguardando Pagamento")
+    UI-->>A: solicitarPagamento(valorTotal)
+    A->>UI: informarPagamento(CartaoCredito)
+    UI->>C: processarAssinatura(CartaoCredito)
+    C->>Pag: <<create>> gerarPagamento(valorTotal, CartaoCredito)
+    C->>Op: solicitarAutorizacao(CartaoCredito, valorTotal)
+    Op-->>C: true (Autorizado)
+    C->>Pag: setStatus("Autorizado")
+    C->>Ass: efetivarAssinatura()
+    Ass->>Ass: setStatus("Ativa")
+    Ass->>Ass: calcularPrevisaoEntrega()
+    Ass->>Ass: gerarProtocolo()
+    Ass-->>C: protocolo, previsao
+    C-->>UI: sucesso(protocolo, previsao)
+    UI-->>A: exibeConfirmacao()
+    end
 2. Diagrama de Classes de Projeto
 Neste diagrama, incorporamos o feedback da entrega anterior (corrigindo agregações/composições e multiplicidades) e adicionamos os métodos identificados no diagrama de sequência, bem como as Classes de Projeto (Controladores, Repositórios e Interfaces Externas).
 
