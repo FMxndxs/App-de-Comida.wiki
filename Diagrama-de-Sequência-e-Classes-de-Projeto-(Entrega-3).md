@@ -1,6 +1,20 @@
-Projeto: Serviço de Assinatura de Marmitas – Plataforma Minha Refeição
-Cenário de Uso: Assinar Plano de Refeições (Fluxo Principal)
-Equipe:   Felipe Mendes Campos - RA 10740655Eric Kanomata Schutz Cabrera - RA 10736688Pedro Henrique Sanchez de Souza - RA 107377951. Diagrama de Sequência (Caminho Feliz)Este diagrama mapeia a interação temporal dos objetos no cenário. Os estímulos do Ator (Assinante) são recebidos pela Interface de Usuário (AppView), que delega a orquestração das regras de negócio para a nova classe de projeto AssinaturaController.   Copiável para o Mermaid do GitHub Wiki:Snippet de códigosequenceDiagram
+# Diagrama de Sequência e Classes de Projeto (Entrega 3)
+
+**Projeto:** Serviço de Assinatura de Marmitas – Plataforma Minha Refeição
+**Cenário de Uso:** Assinar Plano de Refeições (Fluxo Principal)
+**Equipe:**
+* Felipe Mendes Campos - RA 10740655
+* Eric Kanomata Schutz Cabrera - RA 10736688
+* Pedro Henrique Sanchez de Souza - RA 10737795
+
+---
+
+## 1. Diagrama de Sequência (Caminho Feliz)
+
+Este diagrama mapeia a interação temporal dos objetos no cenário. Os estímulos do Ator (`Assinante`) são recebidos pela Interface de Usuário (`AppView`), que delega a orquestração das regras de negócio para a nova classe de projeto `AssinaturaController`. 
+
+```mermaid
+sequenceDiagram
     autonumber
     actor A as Assinante
     participant UI as AppView
@@ -74,7 +88,7 @@ Equipe:   Felipe Mendes Campos - RA 10740655Eric Kanomata Schutz Cabrera - RA 10
     C-->>UI: sucesso(protocolo, previsao)
     UI-->>A: exibeConfirmacao()
     end
-2. Diagrama de Classes de ProjetoNeste diagrama, incorporamos o feedback da entrega anterior (corrigindo agregações/composições e multiplicidades) e adicionamos os métodos identificados no diagrama de sequência, bem como as Classes de Projeto (Controladores, Repositórios e Interfaces Externas).Copiável para o Mermaid do GitHub Wiki:Snippet de códigoclassDiagram
+classDiagram
     %% Classes de Fronteira / Externas (Design)
     class IServicoSMS {
         <<interface>>
@@ -107,7 +121,7 @@ Equipe:   Felipe Mendes Campos - RA 10740655Eric Kanomata Schutz Cabrera - RA 10
         -String preferenciaAlimentar
     }
     class Endereco {
-        -String tipoEndereco %% "Entrega" ou "Cobranca"
+        -String tipoEndereco
         -String cep
         -String rua
         -String numero
@@ -185,4 +199,4 @@ Equipe:   Felipe Mendes Campos - RA 10740655Eric Kanomata Schutz Cabrera - RA 10
     Refeicao <|-- PratoPrincipal
     Refeicao <|-- Acompanhamento
     Refeicao <|-- Sobremesa
-3. Justificativa do Mapeamento (Checklist de Critérios da N2)Para facilitar a correção do professor, evidenciamos abaixo como os critérios da Entrega 3 foram atingidos:Estímulos do Ator: O diagrama de sequência reflete as interações diretas do Assinante (ex: informarCelular(), selecionarPlano(), informarPagamento()) mapeadas diretamente das telas do protótipo.   Distribuição de Objetos e Respostas: A resposta do sistema foi delegada da View (UI) para o Controlador (AssinaturaController), que instancia objetos (CodigoConfirmacao, Pedido, Assinatura) e aciona serviços (IServicoSMS, IOperadoraCartaoCredito).Novas Classes de Projeto: Foram inseridas classes exclusivas da fase de projeto para suportar a arquitetura MVC/Orientada a Serviços, como o AssinaturaController e as Interfaces Externas IOperadoraCartaoCredito e IServicoSMS. Também foi adicionada a classe Cardapio, conforme feedback da correção anterior.Mapeamento de Métodos (Assinaturas): As trocas de mensagens no diagrama de sequência (ex: iniciarAutenticacao(celular), efetivarAssinatura()) foram declaradas como métodos tipados (com parâmetros e retornos) nas respectivas classes do Diagrama de Classes de Projeto.Correção dos Relacionamentos: Atendendo ao feedback da N1, as composições inadequadas foram alteradas para associações simples dirigidas (-->), como em Assinante -> Endereco (já que um endereço de entrega/cobrança pode existir além da transação isolada) e ItemPedido -> Refeicao (removida a agregação, utilizando associação simples). A previsão da primeira entrega foi incluída como atributo na Assinatura.
+
