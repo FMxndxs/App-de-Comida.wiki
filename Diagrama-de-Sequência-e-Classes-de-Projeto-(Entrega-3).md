@@ -561,7 +561,7 @@ O projeto completo em Java, estruturado nos pacotes `boundary`, `controller`, `d
 
 ## 4.2. Vídeo Explicativo: Rastreabilidade UML x Java e Demonstração
 
-👉 **[INSERIR O LINK DO VÍDEO DA ENTREGA 4 (YOUTUBE / DRIVE) AQUI]**
+👉 https://youtu.be/7n4ZuzuZN7s
 
 ### Roteiro e Divisão de Apresentação da Equipe:
 
