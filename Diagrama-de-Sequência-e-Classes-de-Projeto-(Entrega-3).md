@@ -33,6 +33,14 @@ Mapeamento passo a passo da transição entre as interfaces do protótipo para c
 *https://www.figma.com/design/VBXcEKgMcJRXF1SvdQ1Ewm/Untitled?node-id=0-1&t=4HD6kXTujso7IdnT-1.*
 
 <img width="445" height="627" alt="image" src="https://github.com/user-attachments/assets/5890b3b8-3dd3-4cd1-b46f-72a4e2eb36c1" />
+<img width="445" height="627" alt="image" src="https://github.com/user-attachments/assets/d5757e40-2ebc-499e-afd0-98fade80aa7c" />
+<img width="445" height="627" alt="image" src="https://github.com/user-attachments/assets/8eb1ae57-234e-4fa4-9c85-e7b87429dada" />
+<img width="445" height="627" alt="image" src="https://github.com/user-attachments/assets/b45321dd-26cc-4553-9723-fae40bddbc97" />
+<img width="445" height="627" alt="image" src="https://github.com/user-attachments/assets/4e6de07a-2c99-4692-aa27-0d1e71c8b41d" />
+<img width="445" height="627" alt="image" src="https://github.com/user-attachments/assets/84dd00a6-1f86-4572-9a60-4e5ff08103fd" />
+<img width="445" height="627" alt="image" src="https://github.com/user-attachments/assets/864a9c9b-52a6-4ffe-9d67-8e04ba8d9e4f" />
+<img width="445" height="627" alt="image" src="https://github.com/user-attachments/assets/bb7c5d93-a048-4a4a-9f27-759cda2c027d" />
+
 
 
 ## 1.2. Vídeo Explicativo e Distribuição de Responsabilidades (StoryBoard)
