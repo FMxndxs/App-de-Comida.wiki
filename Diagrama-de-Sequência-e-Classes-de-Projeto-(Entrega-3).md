@@ -30,7 +30,10 @@ Mapeamento passo a passo da transição entre as interfaces do protótipo para c
 * **[Tela 9] Pagamento:** Alteração de status (Aguardando Pagamento) $\rightarrow$ Inserção de dados do cartão $\rightarrow$ Solicitação de autorização à Operadora.
 * **[Tela 10] Sucesso:** Alteração de status (Ativa / Aprovado) $\rightarrow$ Geração de protocolo e previsão de entrega $\rightarrow$ Exibição do resumo final da assinatura.
 
-*(Espaço reservado para capturas de tela das interfaces do protótipo no Figma).*
+*https://www.figma.com/design/VBXcEKgMcJRXF1SvdQ1Ewm/Untitled?node-id=0-1&t=4HD6kXTujso7IdnT-1.*
+
+<img width="445" height="627" alt="image" src="https://github.com/user-attachments/assets/5890b3b8-3dd3-4cd1-b46f-72a4e2eb36c1" />
+
 
 ## 1.2. Vídeo Explicativo e Distribuição de Responsabilidades (StoryBoard)
 
